@@ -165,13 +165,13 @@
       <p class="eyebrow">Privacy, in plain language</p>
       <h1 id="policy-title">Your highlights stay yours.</h1>
       <p class="lede">Sideline Save is a local-first sports camera app. Your video and audio stay on your device and in your Photos library. We collect limited app and public-website usage information, plus any contact information you choose to provide through the optional Android waitlist form.</p>
-      <div class="policy-meta"><span>Privacy Policy</span><span>Effective <time datetime="2026-12-10">December 10, 2026</time></span><span>Version 1.6</span></div>
+      <div class="policy-meta"><span>Privacy Policy</span><span>Effective <time datetime="2026-12-14">December 14, 2026</time></span><span>Version 1.7</span></div>
     </section>
 
     <section class="summary-grid" aria-label="Privacy summary">
       <div class="summary-card"><span class="summary-number" aria-hidden="true">1</span><strong>Videos stay in Photos</strong><p>Sideline Save does not upload your saved videos, camera feed, or microphone audio.</p></div>
-      <div class="summary-card"><span class="summary-number" aria-hidden="true">2</span><strong>Analytics are limited</strong><p>We receive limited app interactions and public webpage visit information.</p></div>
-      <div class="summary-card"><span class="summary-number" aria-hidden="true">3</span><strong>App data stays separate</strong><p>We do not sell personal data or share app analytics for ad tracking. This website uses Meta Pixel for advertising measurement.</p></div>
+      <div class="summary-card"><span class="summary-number" aria-hidden="true">2</span><strong>Analytics are limited</strong><p>Our first-party app analytics is separate from Meta’s app install measurement and the website’s analytics.</p></div>
+      <div class="summary-card"><span class="summary-number" aria-hidden="true">3</span><strong>Advertising measurement is disclosed</strong><p>The app uses Meta’s SDK to measure installs and launches from Meta ads. The website uses Meta Pixel for web events.</p></div>
     </section>
 
     <div class="policy-layout">
@@ -217,7 +217,8 @@
 
         <section id="analytics">
           <h2>Analytics we collect</h2>
-          <p>When analytics is enabled in a distributed build, Sideline Save may send limited product analytics over HTTPS to a developer-operated endpoint hosted on Amazon Web Services.</p>
+          <h3>First-party app analytics</h3>
+          <p>When first-party analytics is enabled in a distributed build, Sideline Save may send limited product analytics over HTTPS to a developer-operated endpoint hosted on Amazon Web Services. This event stream is separate from the Meta SDK and is not sent to Meta.</p>
           <div class="table-wrap">
             <table>
               <thead><tr><th scope="col">Apple category</th><th scope="col">What Sideline Save sends</th><th scope="col">Purpose</th></tr></thead>
@@ -230,11 +231,15 @@
           </div>
           <p>Analytics also includes app version, platform, build audience, and technical event or batch identifiers needed to deliver and process the events.</p>
           <p>Apple uses the broad “Device ID” label for the persistent random installation identifier. It is not an Apple advertising identifier, IDFV, hardware serial number, account ID, or contact identifier. It changes after the app is deleted and installed again.</p>
-          <p>Sideline Save does not send your name, email address, precise location, contacts, advertising identifier, hardware identifier, Photos content, video content, audio content, crash logs, performance measurements, or capture diagnostics as analytics.</p>
+          <p>Our first-party analytics service does not receive your name, email address, precise location, contacts, advertising identifier, hardware identifier, Photos content, video content, audio content, crash logs, performance measurements, or capture diagnostics.</p>
+          <h3>Meta measurement in the app</h3>
+          <p>Sideline Save includes Meta’s Facebook SDK for install measurement. When configured, the SDK sends install and launch events and related device, app, and network information (which may include an IP address) to Meta. The SDK’s privacy manifest declares device-ID use for advertising measurement and analytics. Sideline Save never asks for App Tracking Transparency permission and keeps collection of Apple’s advertising identifier (IDFA) disabled. The SDK reads the tracking status from iOS. Apple’s ad attribution system can send Meta limited campaign attribution reports without an advertising identifier or a tracking prompt. Those reports can arrive later and may omit campaign details.</p>
+          <p>Meta’s SDK can automatically log completed in-app purchases as well as installs and launches. We do not add custom app events. The purchase event can be disabled in the Meta app-event settings; until that setting is confirmed, treat subscription purchase events as potentially sent to Meta. The SDK may also send limited technical diagnostics about the SDK, such as a crash report. We do not send your name, contact details, saved videos, camera or microphone recordings, Photos content, or our first-party analytics event stream to Meta through this integration.</p>
+          <p>Meta uses app events and related information to measure advertising performance and may use data under its own privacy terms. You can review Meta’s data practices in <a href="https://www.facebook.com/privacy/policy/">Meta’s Privacy Policy</a>. Meta app measurement and the website Pixel are separate integrations: the Pixel measures website page views and App Store-link clicks and does not tell Sideline Save whether someone installed the app.</p>
           <h3>Public website analytics</h3>
           <p>The public Sideline Save webpages use Google Analytics and Meta Pixel. Google Analytics measures visits, App Store and optional Android-waitlist link clicks, successful Android-waitlist form submissions, and which pages and calls to action are useful. The Google tag may process the page URL and title, referring page, button placement, browser and device information, approximate region derived from network information, and a browser identifier stored by Google Analytics. When an Android-waitlist submission is successfully added to the Android waitlist, the automation sends Google Analytics an anonymous event that a lead was generated; it does not send the form response, name, email address, or App Store Connect identifier.</p>
           <p>Meta Pixel measures page views and clicks on App Store links for ad attribution and optimization. For those events, Meta may receive the page URL, referring page, event name, non-personal button placement, browser and device information, network information such as an IP address, and browser identifiers or cookies. Sideline Save does not send Meta your name, email address, Android-waitlist form response, app data, videos, audio, Photos information, or saved-video records. Meta handles information it receives under its own privacy terms and may use it to measure ads and personalize ad delivery across Meta technologies. The Pixel does not tell Sideline Save whether a person installed the iPhone app.</p>
-          <p>Website analytics and advertising measurement are separate from the app’s installation analytics. The website tags do not receive your Sideline Save videos, audio, Photos information, or app records.</p>
+          <p>Website tags and the app SDK send separate event streams. The website tags do not receive your Sideline Save videos, audio, Photos information, or app records.</p>
         </section>
 
         <section id="waitlist">
@@ -254,15 +259,15 @@
             <li>operate, secure, and troubleshoot the analytics service; and</li>
             <li>manage requested Android waitlist access and launch announcements.</li>
           </ul>
-          <p>We do not use app analytics or Android-waitlist form information for advertising profiles, credit decisions, or attempts to identify an anonymous app installation. Meta Pixel receives the limited public website events described above for advertising measurement and optimization.</p>
+          <p>We do not use our first-party app analytics or Android-waitlist form information for advertising profiles, credit decisions, or attempts to identify an anonymous app installation. Meta receives the separate app install and launch events described above for app advertising measurement; automatic purchase events may also be sent unless disabled in the Meta app-event settings. Meta Pixel receives the limited public website events described above for website advertising measurement and optimization.</p>
         </section>
 
         <section id="sharing">
           <h2>Sharing and service providers</h2>
-          <p>Sideline Save does not sell personal data or use data brokers. App analytics is not shared for cross-app advertising or tracking. Public website page views and App Store-link clicks are shared with Meta through Meta Pixel for advertising measurement and optimization.</p>
+          <p>Sideline Save does not sell personal data or use data brokers. Our first-party app analytics event stream is not shared with Meta. App install, launch, and any enabled automatic purchase events are sent separately through Meta’s SDK for app advertising measurement. Public website page views and App Store-link clicks are sent separately through Meta Pixel for website advertising measurement and optimization.</p>
           <p>Amazon Web Services provides infrastructure for the analytics endpoint. Service providers may process the limited information described here only to provide, protect, and maintain the service. They are required to protect it consistently with this policy and applicable requirements.</p>
-          <p>Google provides Analytics for public webpage measurement and the Forms and Sheets services used to collect and store Android-waitlist responses. Google may process browser, device, identifier, technical, and network information under its own privacy terms when you visit a public Sideline Save page or submit the form. Meta provides the Pixel service used for website ad measurement and may process the browser, device, event, and network information described above under its own privacy terms.</p>
-          <p>Internet infrastructure necessarily processes network information, such as an IP address, to deliver a request. Sideline Save does not place an IP address in its app analytics event payload or use network information to build an identity or advertising profile.</p>
+          <p>Google provides Analytics for public webpage measurement and the Forms and Sheets services used to collect and store Android-waitlist responses. Google may process browser, device, identifier, technical, and network information under its own privacy terms when you visit a public Sideline Save page or submit the form. Meta provides the SDK used for app install measurement and the Pixel used for website ad measurement. Meta may process the app events, device information, website identifiers, browser information, and network information described above under its own privacy terms.</p>
+          <p>Internet infrastructure necessarily processes network information, such as an IP address, to deliver a request. Sideline Save does not place an IP address in its first-party app analytics event payload or use network information to build an identity or advertising profile.</p>
           <p>When you intentionally share a clip using the iOS share sheet, the destination you choose receives the content you selected. Its handling of that content is governed by its own privacy policy.</p>
         </section>
 
@@ -272,7 +277,7 @@
           <p>App settings, saved-video references, local statistics, recoverable buffers, and queued analytics remain in the app’s private container until normal app cleanup removes them or you delete Sideline Save. Recoverable buffers expire after approximately five minutes. Temporary share files are removed after sharing or, if interrupted, after 24 hours.</p>
           <p>Deleting Sideline Save removes its private on-device data and causes a future installation to create a new random installation identifier. Videos already saved to Photos remain there until you delete them in Sideline Save or the Photos app.</p>
           <h3>Uploaded analytics</h3>
-          <p>Raw app analytics is retained only as long as reasonably necessary to operate, secure, understand, and improve Sideline Save. Aggregated statistics that no longer identify an installation may be retained longer. Google Analytics and Meta Pixel website information is retained according to the relevant account settings and each provider’s service policies.</p>
+          <p>Raw first-party app analytics is retained only as long as reasonably necessary to operate, secure, understand, and improve Sideline Save. Aggregated statistics that no longer identify an installation may be retained longer. Meta app events and Meta Pixel website information, and Google Analytics website information, are retained according to the relevant account settings and each provider’s service policies.</p>
           <h3>Android-waitlist information</h3>
           <p>Android-waitlist form information is retained while it is needed to administer the waitlist and requested launch communications. You may unsubscribe from an email or contact the developer to have your form information deleted.</p>
         </section>
@@ -285,7 +290,7 @@
             <li>You can delete saved clips from Sideline Save or Photos.</li>
             <li>Local editing signals are removed when Sideline Save removes the clip's local record, or when the app is deleted. Deleting a video only in Photos does not immediately remove its local app metadata. Temporary buffer signals expire with their buffers. Local sidecars may be included in device backups but are not stored in the Photos asset or synchronized by Sideline Save across devices.</li>
             <li>You can stop future analytics collection from an installation by deleting the app. This also removes queued, not-yet-uploaded analytics from the device.</li>
-            <li>You can limit public website analytics and ad measurement with browser cookie, script-blocking, or privacy controls, adjust ad preferences with Google and Meta, and clear website data stored by your browser.</li>
+            <li>You can adjust ad preferences with Meta and limit public website analytics with browser cookie, script-blocking, or privacy controls.</li>
             <li>You can unsubscribe from Android-waitlist emails or ask the developer to delete your form response.</li>
             <li>You may contact the developer to ask questions or request access to, correction of, or deletion of applicable information.</li>
           </ul>
@@ -299,12 +304,12 @@
 
         <section id="security">
           <h2>Security</h2>
-          <p>Sideline Save uses administrative and technical safeguards appropriate to the limited information it handles. Analytics is sent over HTTPS, requests are signed for service integrity, and the app avoids placing media or personal identifiers in analytics payloads. No method of storage or internet transmission can be guaranteed completely secure.</p>
+          <p>Sideline Save uses administrative and technical safeguards appropriate to the limited information it handles. First-party analytics is sent over HTTPS and requests are signed for service integrity. The app does not send media or personal identifiers through its first-party analytics pipeline. No method of storage or internet transmission can be guaranteed completely secure.</p>
         </section>
 
         <section id="international">
           <h2>International processing</h2>
-          <p>The app analytics service is hosted in the United States. Google may process website analytics and Android-waitlist form information, and Meta may process website advertising-measurement information, in locations where they operate. If you use Sideline Save, visit its public webpages, or request Android access from another country, information may be processed in the United States or other locations where privacy laws may differ from those in your location.</p>
+          <p>The app analytics service is hosted in the United States. Google may process website analytics and Android-waitlist form information, and Meta may process app and website advertising-measurement information, in locations where they operate. If you use Sideline Save, visit its public webpages, or request Android access from another country, information may be processed in the United States or other locations where privacy laws may differ from those in your location.</p>
         </section>
 
         <section id="changes">
